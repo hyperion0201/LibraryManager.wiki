@@ -35,4 +35,4 @@
 Working on it. Stay tuned.
 
 
->                        Copyright@ Hoang Minh Hieu a.k.a hyperion 2017. The Library Manager Project.
+>  Copyright@ Hoang Minh Hieu a.k.a hyperion 2017. The Library Manager Project.
