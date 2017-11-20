@@ -34,6 +34,7 @@
 ## Additional functions 
 - English language interface
 - See book name in some Statistics functions.
+
 Working on more features. Stay tuned.
 
 
