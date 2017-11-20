@@ -32,7 +32,9 @@
 - Books in borrowing status stats.
 - Students in late-returning status stats.
 ## Additional functions 
-Working on it. Stay tuned.
+- English language interface
+- See book name in some Statistics functions.
+Working on more features. Stay tuned.
 
 
 >  Copyright@ Hoang Minh Hieu a.k.a hyperion 2017. The Library Manager Project.
