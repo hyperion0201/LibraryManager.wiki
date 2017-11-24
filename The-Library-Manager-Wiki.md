@@ -32,7 +32,7 @@
 - Books in borrowing status stats.
 - Students in late-returning status stats.
 ## Additional functions 
-- English language interface
+- EN-US language interface (optional)
 - See book name in some Statistics functions.
 
 Working on more features. Stay tuned.
