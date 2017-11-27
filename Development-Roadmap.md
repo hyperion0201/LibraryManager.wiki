@@ -136,7 +136,98 @@ But if we add "getchar()" :
 It will work now.
 #### IMPORTANT : Call getchar() (or equivalent) to consume the newline before calling gets();
 
-#### If u have any problem, go to this wiki for contributing/solving it.
+- Menu creation
+
+In console application, for creating menu, i split it into activities for easy managing and arranging. Let's take a look at my project :
+
+My project has duo-optional languages for selection: vi-VN or en-US. So in console app in with C, i can't store string in two languages for reusing, the only solution is creating a clone of function files, converting strings, chars from vi-VN to en-US. This may increase time for compiling, but i put a new language to it. That's cool.
+
+For more example, take a closer look at my project, you will find it. 
+
++ In Introduction.cpp file (currently vi-VN lang):
+```
+void Introduction(){
+    printf("Chao cac ban, toi la Hieu");
+}
+```
+We change it into en-US lang, by converting the string in "printf" keyword, change function name so as to it can be different to vi-VN function:
+```
+void IntroductionENG(){
+    printf("Hello everyone, i'm Hieu");
+}
+```
+then in main activity, we clone it into 2 version for en-US:
+| | |
+|----|-----|
+| MainActivity.cpp | call all functions by my user's choice in main menu |
+| MainActivityENG.cpp | same as above file, but only take en-US functions |
+
+then, we create a file name LanguageSelection.cpp, return user's choice : 1 is vi-VN, 2 is en-US.
+```
+int LanguageSelection()
+{
+    int lang;
+	
+	while (true)
+	{
+		system("cls");
+		printf("\n\n\n\n\n\n\n");
+		printf("\t\t\t\t\tMoi chon ngon ngu/Select your language :\n\n");
+		printf("\t\t\t\t\t\t  1. Tieng Viet \n");
+		printf("\t\t\t\t\t\t  2. English  \n\n");
+		printf("\n\t\t\t\t   -> Nhap vao lua chon cua ban /Input your choice : ");
+		scanf_s("%d", &lang);
+		if (lang == 1 || lang == 2) break;
+		else
+		{
+			printf("\n\t\t\t  -> Lua chon khong ton tai ! / Invalid option !\n");
+			Sleep(1000);
+			continue;
+		}
+	}
+		
+	getchar();
+    return lang;
+}
+```
+finally in Main.cpp, we call we call the LanguageSelection to prompt user for choice, then we call the MainActivity based user's input.
+```
+#include "MainActivity.h"
+void main(){
+    int langchoice;
+    langchoice = LanguageSelection();
+	if (langchoice == 1)
+	{	
+		Sleep(500);
+		printf("\n\t\t\t\t   -> Dang thiet lap ngon ngu ");
+		for (int i = 0; i < 3; i++)
+		{
+			Sleep(500);
+			printf(".");
+		}
+		printf(" OK");
+		Sleep(500);
+		system("cls");
+		MainActivity();
+	}
+       
+        else if(langchoice == 2)
+        {
+			Sleep(500);
+			printf("\n\t\t\t\t   -> Setting language");
+			for (int i = 0; i < 3; i++)
+			{
+				Sleep(500);
+				printf(".");
+			}
+			printf(" Done");
+			Sleep(500);
+			system("cls");
+            MainActivityENG();
+        }
+}
+```
+#### If u have any problem, go to this wiki, or pull request for contributing/solving it.
 
 MIT © Hieu Hoang Minh. 2017.
 
