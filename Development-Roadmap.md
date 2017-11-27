@@ -78,8 +78,9 @@
 | LanguageSelection.cpp | language selection function |
 | Main.cpp | application started here.
 
-## Some problem i faced in this project :
-- variable/function already defined in XXXXXX.obj 
+## Some problems i faced in this project :
+### variable/function already defined in XXXXXX.obj 
+
 This error occurred because i don't put the "include guard", that made the compiler defined it many times, caused this error.
 
 Solution : put the include guard
@@ -94,7 +95,7 @@ or you can use the pargama once guard (not recommended)
 #pragma once
 <continue declaring...>
 ```
-- i can't use the variables from A file to B file and B to A ?
+### i can't use the variables from A file to B file and B to A ?
 
 The problem come, which tell me that i don't set any variables "extend", so A file can't read B's variables.
 
@@ -102,7 +103,7 @@ Solution : make the variable extend by put the "extern" keyword in header file, 
 
 For example code, please scroll-up, i've mentioned.
 
-- the gets() command is ignored, i can't type a string and read it by gets() command ?
+###  the gets() command is ignored, i can't type a string and read it by gets() command ?
 
 As you know, when we use "scanf()" command, the pre-variable received a buffered-input, and what we typed and scanf(), still in the cache-buffer, the newline we input when we "scanf()" is being taken as an input for next "gets()" command, so when the compiler faces the "gets()" command, it got an empty string, as we knew it has been ignored.
 
@@ -136,9 +137,9 @@ But if we add "getchar()" :
 It will work now.
 #### IMPORTANT : Call getchar() (or equivalent) to consume the newline before calling gets();
 
-- Menu creation
+### Menu and duo-languages creation 
 
-In console application, for creating menu, i split it into activities for easy managing and arranging. Let's take a look at my project :
+In console application, for creating menu, i split it into activities for easy managing and arranging by switch keyword. Let's take a look at my project :
 
 My project has duo-optional languages for selection: vi-VN or en-US. So in console app in with C, i can't store string in two languages for reusing, the only solution is creating a clone of function files, converting strings, chars from vi-VN to en-US. This may increase time for compiling, but i put a new language to it. That's cool.
 
