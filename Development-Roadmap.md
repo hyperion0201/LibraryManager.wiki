@@ -1,4 +1,5 @@
 
+![logo](https://camo.githubusercontent.com/9cf76f2bd4230c106e7ea7c8b557a5afb4df85d7/68747470733a2f2f7261772e6769746875622e636f6d2f6164616d2d702f6d61726b646f776e2d686572652f6d61737465722f7372632f636f6d6d6f6e2f696d616765732f69636f6e34382e706e67) 
 # Development Roadmap
 > This is my Roadmap for this project. It shows you how i created this.         
 > So, where we should be begin for developing this app?
@@ -134,5 +135,9 @@ But if we add "getchar()" :
 ```
 It will work now.
 #### IMPORTANT : Call getchar() (or equivalent) to consume the newline before calling gets();
+
+#### If u have any problem, go to this wiki for contributing/solving it.
+
+MIT © Hieu Hoang Minh. 2017.
 
 
